@@ -1,0 +1,37 @@
+# FairLens AI - Python Requirements
+# Note: This is a React-based application, not a native Streamlit app
+# These requirements are only for the streamlit_app.py bridge file
+
+streamlit>=1.28.0
+
+# ============================================
+# IMPORTANT NOTE:
+# ============================================
+# This application is built with React + TypeScript, not Python/Streamlit.
+# To run the actual application, you need Node.js and npm:
+#
+#   npm install
+#   npm run dev
+#
+# The streamlit_app.py file is only a helper/bridge script
+# that provides instructions on how to run the React app.
+#
+# ============================================
+# FOR ACTUAL DEPLOYMENT:
+# ============================================
+# 
+# Option 1: Vercel (Recommended)
+#   vercel --prod
+#
+# Option 2: Netlify
+#   netlify deploy --prod
+#
+# Option 3: GitHub Pages
+#   npm run deploy
+#
+# Option 4: Any static host
+#   npm run build
+#   # Upload dist/index.html
+#
+# See DEPLOYMENT.md for full deployment guide
+# ============================================
